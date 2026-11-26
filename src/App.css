@@ -1,0 +1,55 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    background-color: #dcd7d7;
+    padding: 50px;
+}
+
+.container {
+    max-width: 950px;
+    margin: auto;
+}
+
+h1 {
+    text-align: center;
+    background-color: #ffffff;
+    color: #243b70;
+    padding: 25px;
+    border-radius: 12px;
+    margin-bottom: 40px;
+    font-size: 36px;
+}
+
+.student-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.student-card {
+    background-color: #eeeeee;
+    border: 1px solid #cccccc;
+    border-radius: 12px;
+    padding: 20px;
+}
+
+.student-card h2 {
+    color: #222;
+    font-size: 25px;
+    margin-bottom: 20px;
+}
+
+.student-card p {
+    color: #444;
+    font-size: 18px;
+    margin-bottom: 12px;
+}
+
+.student-card strong {
+    color: #222;
+}
